@@ -1,0 +1,26 @@
+﻿@model IEnumerable<EmployeeManagementSystem.Models.Employee>
+@{
+    ViewData["Title"] = "GetCertainAge";
+}
+
+<h1 style="color:#2d6a4f" class="text-center">Employees Over 30</h1>
+
+<table class="table table-success table-striped">
+    <thead>
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var employee in Model)
+        {
+            <tr>
+                <td>@employee.FirstName</td>
+                <td>@employee.LastName</td>
+                <td>@employee.Age</td>
+            </tr>
+        }
+    </tbody>
+</table>
